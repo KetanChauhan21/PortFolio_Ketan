@@ -1,3 +1,4 @@
+import NavBar from "../Components/NavBar"
 import StarBackground from "../Components/StarBackground"
 import ThemeToggle from "../Components/ThemeToggle"
 
@@ -11,7 +12,7 @@ export const Home = () => {
             <StarBackground />
 
             {/* Navbar  */}
-
+            <NavBar/>
 
             {/* Main Content  */}
 
